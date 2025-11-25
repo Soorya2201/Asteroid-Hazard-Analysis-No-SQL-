@@ -1,0 +1,1542 @@
+[
+    {
+        "_id": "3427459",
+        "name": "(2008 SS)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-03",
+        "absolute_magnitude_h": 22.11,
+        "min_estimated_diameter_km": 0.100590039,
+        "max_estimated_diameter_km": 0.2249261651,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "3716631",
+        "name": "(2015 HN9)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-03",
+        "absolute_magnitude_h": 22.16,
+        "min_estimated_diameter_km": 0.0983003302,
+        "max_estimated_diameter_km": 0.2198062205,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "3720000",
+        "name": "(2015 KT120)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-03",
+        "absolute_magnitude_h": 25.1,
+        "min_estimated_diameter_km": 0.0253837029,
+        "max_estimated_diameter_km": 0.0567596853,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54201807",
+        "name": "(2021 SY3)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-03",
+        "absolute_magnitude_h": 27.0,
+        "min_estimated_diameter_km": 0.0105816886,
+        "max_estimated_diameter_km": 0.023661375,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54212590",
+        "name": "(2021 UJ1)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-03",
+        "absolute_magnitude_h": 26.33,
+        "min_estimated_diameter_km": 0.0144063837,
+        "max_estimated_diameter_km": 0.0322136532,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54265626",
+        "name": "(2022 FL1)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-03",
+        "absolute_magnitude_h": 29.24,
+        "min_estimated_diameter_km": 0.0037718549,
+        "max_estimated_diameter_km": 0.0084341239,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54300842",
+        "name": "(2022 QG41)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-03",
+        "absolute_magnitude_h": 21.96,
+        "min_estimated_diameter_km": 0.1077841687,
+        "max_estimated_diameter_km": 0.2410127282,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54309253",
+        "name": "(2022 SK21)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-03",
+        "absolute_magnitude_h": 25.6,
+        "min_estimated_diameter_km": 0.0201629919,
+        "max_estimated_diameter_km": 0.0450858206,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54324411",
+        "name": "(2022 VV)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-03",
+        "absolute_magnitude_h": 23.69,
+        "min_estimated_diameter_km": 0.0485909037,
+        "max_estimated_diameter_km": 0.1086525639,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54383301",
+        "name": "(2023 RV12)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-03",
+        "absolute_magnitude_h": 26.2,
+        "min_estimated_diameter_km": 0.0152951935,
+        "max_estimated_diameter_km": 0.0342010925,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54385247",
+        "name": "(2023 SV1)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-03",
+        "absolute_magnitude_h": 24.13,
+        "min_estimated_diameter_km": 0.0396784754,
+        "max_estimated_diameter_km": 0.0887237683,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54417174",
+        "name": "(2023 XJ16)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-03",
+        "absolute_magnitude_h": 19.92,
+        "min_estimated_diameter_km": 0.2757750529,
+        "max_estimated_diameter_km": 0.6166517648,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54486931",
+        "name": "(2024 TW)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-03",
+        "absolute_magnitude_h": 28.95,
+        "min_estimated_diameter_km": 0.0043107712,
+        "max_estimated_diameter_km": 0.0096391775,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54542743",
+        "name": "(2025 QK10)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-03",
+        "absolute_magnitude_h": 24.12,
+        "min_estimated_diameter_km": 0.0398616229,
+        "max_estimated_diameter_km": 0.0891332986,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54544998",
+        "name": "(2025 RH2)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-03",
+        "absolute_magnitude_h": 24.9,
+        "min_estimated_diameter_km": 0.0278326768,
+        "max_estimated_diameter_km": 0.0622357573,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54546468",
+        "name": "(2025 SV2)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-03",
+        "absolute_magnitude_h": 24.68,
+        "min_estimated_diameter_km": 0.0308003021,
+        "max_estimated_diameter_km": 0.0688715693,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54547367",
+        "name": "(2025 SV6)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-03",
+        "absolute_magnitude_h": 27.16,
+        "min_estimated_diameter_km": 0.009830033,
+        "max_estimated_diameter_km": 0.0219806221,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54549682",
+        "name": "(2025 TC)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-03",
+        "absolute_magnitude_h": 27.01,
+        "min_estimated_diameter_km": 0.0105330702,
+        "max_estimated_diameter_km": 0.0235526609,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54549686",
+        "name": "(2025 SE29)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-03",
+        "absolute_magnitude_h": 22.76,
+        "min_estimated_diameter_km": 0.0745684261,
+        "max_estimated_diameter_km": 0.1667400697,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54550514",
+        "name": "(2025 TS)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-03",
+        "absolute_magnitude_h": 27.35,
+        "min_estimated_diameter_km": 0.0090064777,
+        "max_estimated_diameter_km": 0.0201390963,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54552592",
+        "name": "(2025 TA5)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-03",
+        "absolute_magnitude_h": 24.17,
+        "min_estimated_diameter_km": 0.0389542616,
+        "max_estimated_diameter_km": 0.087104377,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54552670",
+        "name": "(2025 TT5)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-03",
+        "absolute_magnitude_h": 23.54,
+        "min_estimated_diameter_km": 0.0520660914,
+        "max_estimated_diameter_km": 0.1164233197,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "3781988",
+        "name": "(2017 SJ20)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-02",
+        "absolute_magnitude_h": 22.34,
+        "min_estimated_diameter_km": 0.0904804968,
+        "max_estimated_diameter_km": 0.2023205415,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "3782063",
+        "name": "(2017 TG1)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-02",
+        "absolute_magnitude_h": 22.9,
+        "min_estimated_diameter_km": 0.0699125232,
+        "max_estimated_diameter_km": 0.1563291544,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "3873325",
+        "name": "(2019 TA1)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-02",
+        "absolute_magnitude_h": 26.1,
+        "min_estimated_diameter_km": 0.0160160338,
+        "max_estimated_diameter_km": 0.0358129403,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "3879167",
+        "name": "(2019 TA7)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-02",
+        "absolute_magnitude_h": 26.3,
+        "min_estimated_diameter_km": 0.0146067964,
+        "max_estimated_diameter_km": 0.0326617897,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "3879143",
+        "name": "(2019 TR6)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-02",
+        "absolute_magnitude_h": 25.2,
+        "min_estimated_diameter_km": 0.0242412481,
+        "max_estimated_diameter_km": 0.0542050786,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54016464",
+        "name": "(2020 GE1)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-02",
+        "absolute_magnitude_h": 27.1,
+        "min_estimated_diameter_km": 0.0101054342,
+        "max_estimated_diameter_km": 0.0225964377,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54130760",
+        "name": "(2021 EN2)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-02",
+        "absolute_magnitude_h": 23.95,
+        "min_estimated_diameter_km": 0.0431077124,
+        "max_estimated_diameter_km": 0.0963917753,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54185582",
+        "name": "(2021 PS16)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-02",
+        "absolute_magnitude_h": 23.12,
+        "min_estimated_diameter_km": 0.0631764148,
+        "max_estimated_diameter_km": 0.1412667581,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54212589",
+        "name": "(2021 UG1)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-02",
+        "absolute_magnitude_h": 25.16,
+        "min_estimated_diameter_km": 0.0246919266,
+        "max_estimated_diameter_km": 0.0552128263,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54321452",
+        "name": "(2022 UL13)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-02",
+        "absolute_magnitude_h": 23.28,
+        "min_estimated_diameter_km": 0.0586887658,
+        "max_estimated_diameter_km": 0.1312320699,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54385233",
+        "name": "(2023 RG22)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-02",
+        "absolute_magnitude_h": 26.12,
+        "min_estimated_diameter_km": 0.0158691979,
+        "max_estimated_diameter_km": 0.0354846053,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54393149",
+        "name": "(2023 TV9)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-02",
+        "absolute_magnitude_h": 24.75,
+        "min_estimated_diameter_km": 0.0298232505,
+        "max_estimated_diameter_km": 0.0666868155,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54414145",
+        "name": "(2023 XZ2)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-02",
+        "absolute_magnitude_h": 27.67,
+        "min_estimated_diameter_km": 0.007772397,
+        "max_estimated_diameter_km": 0.0173796081,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54486934",
+        "name": "(2024 TZ)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-02",
+        "absolute_magnitude_h": 23.32,
+        "min_estimated_diameter_km": 0.0576175751,
+        "max_estimated_diameter_km": 0.1288368146,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54546119",
+        "name": "(2025 SY)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-02",
+        "absolute_magnitude_h": 26.96,
+        "min_estimated_diameter_km": 0.0107784169,
+        "max_estimated_diameter_km": 0.0241012728,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54546407",
+        "name": "(2025 SB2)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-02",
+        "absolute_magnitude_h": 24.81,
+        "min_estimated_diameter_km": 0.0290104841,
+        "max_estimated_diameter_km": 0.0648694146,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54545769",
+        "name": "(2025 SH)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-02",
+        "absolute_magnitude_h": 27.33,
+        "min_estimated_diameter_km": 0.0090898136,
+        "max_estimated_diameter_km": 0.0203254411,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54546465",
+        "name": "(2025 SS2)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-02",
+        "absolute_magnitude_h": 24.14,
+        "min_estimated_diameter_km": 0.0394961694,
+        "max_estimated_diameter_km": 0.0883161196,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54549111",
+        "name": "(2025 SV21)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-02",
+        "absolute_magnitude_h": 26.05,
+        "min_estimated_diameter_km": 0.0163890951,
+        "max_estimated_diameter_km": 0.0366471308,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54549696",
+        "name": "(2025 TG)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-02",
+        "absolute_magnitude_h": 27.08,
+        "min_estimated_diameter_km": 0.0101989386,
+        "max_estimated_diameter_km": 0.02280552,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54549117",
+        "name": "(2025 SN23)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-02",
+        "absolute_magnitude_h": 24.49,
+        "min_estimated_diameter_km": 0.0336166921,
+        "max_estimated_diameter_km": 0.0751692087,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54550575",
+        "name": "(2025 TP1)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-02",
+        "absolute_magnitude_h": 27.52,
+        "min_estimated_diameter_km": 0.0083282735,
+        "max_estimated_diameter_km": 0.0186225856,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54551096",
+        "name": "(2025 TY1)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-02",
+        "absolute_magnitude_h": 22.97,
+        "min_estimated_diameter_km": 0.0676947481,
+        "max_estimated_diameter_km": 0.1513700585,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54551101",
+        "name": "(2025 TQ2)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-02",
+        "absolute_magnitude_h": 30.55,
+        "min_estimated_diameter_km": 0.0020632648,
+        "max_estimated_diameter_km": 0.0046136004,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54553577",
+        "name": "(2025 TM12)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-02",
+        "absolute_magnitude_h": 25.37,
+        "min_estimated_diameter_km": 0.0224158379,
+        "max_estimated_diameter_km": 0.0501233372,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54553659",
+        "name": "(2025 UG1)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-02",
+        "absolute_magnitude_h": 26.76,
+        "min_estimated_diameter_km": 0.0118182991,
+        "max_estimated_diameter_km": 0.0264265201,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54555161",
+        "name": "(2025 UM9)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-02",
+        "absolute_magnitude_h": 21.092,
+        "min_estimated_diameter_km": 0.1607514787,
+        "max_estimated_diameter_km": 0.3594512339,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "2247517",
+        "name": "247517 (2002 QY6)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-05",
+        "absolute_magnitude_h": 19.62,
+        "min_estimated_diameter_km": 0.3166321257,
+        "max_estimated_diameter_km": 0.708010957,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "2319988",
+        "name": "319988 (2007 DK)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-05",
+        "absolute_magnitude_h": 19.43,
+        "min_estimated_diameter_km": 0.3455850738,
+        "max_estimated_diameter_km": 0.7727517171,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "3092506",
+        "name": "(2001 WJ4)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-05",
+        "absolute_magnitude_h": 27.4,
+        "min_estimated_diameter_km": 0.0088014652,
+        "max_estimated_diameter_km": 0.0196806745,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "3746623",
+        "name": "(2016 EF156)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-05",
+        "absolute_magnitude_h": 24.7,
+        "min_estimated_diameter_km": 0.0305179233,
+        "max_estimated_diameter_km": 0.0682401509,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "3830865",
+        "name": "(2018 SP1)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-05",
+        "absolute_magnitude_h": 23.2,
+        "min_estimated_diameter_km": 0.0608912622,
+        "max_estimated_diameter_km": 0.1361570015,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54051291",
+        "name": "(2020 QW2)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-05",
+        "absolute_magnitude_h": 20.6,
+        "min_estimated_diameter_km": 0.2016299194,
+        "max_estimated_diameter_km": 0.4508582062,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54296533",
+        "name": "(2022 QE1)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-05",
+        "absolute_magnitude_h": 28.33,
+        "min_estimated_diameter_km": 0.0057352846,
+        "max_estimated_diameter_km": 0.0128244863,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54547735",
+        "name": "(2025 SY10)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-05",
+        "absolute_magnitude_h": 26.16,
+        "min_estimated_diameter_km": 0.0155795524,
+        "max_estimated_diameter_km": 0.0348369383,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54549113",
+        "name": "(2025 SJ22)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-05",
+        "absolute_magnitude_h": 25.4,
+        "min_estimated_diameter_km": 0.022108281,
+        "max_estimated_diameter_km": 0.0494356193,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54550507",
+        "name": "(2025 TO)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-05",
+        "absolute_magnitude_h": 28.05,
+        "min_estimated_diameter_km": 0.0065246163,
+        "max_estimated_diameter_km": 0.0145894856,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54549130",
+        "name": "(2025 SO27)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-05",
+        "absolute_magnitude_h": 27.38,
+        "min_estimated_diameter_km": 0.0088829042,
+        "max_estimated_diameter_km": 0.0198627775,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54550502",
+        "name": "(2025 TL)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-05",
+        "absolute_magnitude_h": 23.44,
+        "min_estimated_diameter_km": 0.0545198907,
+        "max_estimated_diameter_km": 0.1219101818,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54549110",
+        "name": "(2025 SN21)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-05",
+        "absolute_magnitude_h": 26.71,
+        "min_estimated_diameter_km": 0.0120935826,
+        "max_estimated_diameter_km": 0.0270420729,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54551099",
+        "name": "(2025 TO2)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-05",
+        "absolute_magnitude_h": 26.42,
+        "min_estimated_diameter_km": 0.0138214936,
+        "max_estimated_diameter_km": 0.0309057992,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54552822",
+        "name": "(2025 TW5)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-05",
+        "absolute_magnitude_h": 25.63,
+        "min_estimated_diameter_km": 0.0198863453,
+        "max_estimated_diameter_km": 0.04446722,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54553925",
+        "name": "(2025 UM2)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-05",
+        "absolute_magnitude_h": 23.62,
+        "min_estimated_diameter_km": 0.0501828101,
+        "max_estimated_diameter_km": 0.1122121746,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54553931",
+        "name": "(2025 US2)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-05",
+        "absolute_magnitude_h": 25.17,
+        "min_estimated_diameter_km": 0.0245784775,
+        "max_estimated_diameter_km": 0.0549591464,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "3428698",
+        "name": "(2008 TD)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-04",
+        "absolute_magnitude_h": 25.4,
+        "min_estimated_diameter_km": 0.022108281,
+        "max_estimated_diameter_km": 0.0494356193,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "3667048",
+        "name": "(2014 GQ17)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-04",
+        "absolute_magnitude_h": 27.1,
+        "min_estimated_diameter_km": 0.0101054342,
+        "max_estimated_diameter_km": 0.0225964377,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "3799876",
+        "name": "(2018 ES3)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-04",
+        "absolute_magnitude_h": 24.64,
+        "min_estimated_diameter_km": 0.0313729225,
+        "max_estimated_diameter_km": 0.0701519874,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "3878561",
+        "name": "(2019 TS1)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-04",
+        "absolute_magnitude_h": 24.26,
+        "min_estimated_diameter_km": 0.0373727432,
+        "max_estimated_diameter_km": 0.0835679943,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "3879165",
+        "name": "(2019 TY6)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-04",
+        "absolute_magnitude_h": 25.04,
+        "min_estimated_diameter_km": 0.0260948603,
+        "max_estimated_diameter_km": 0.0583498816,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "3991587",
+        "name": "(2020 CR2)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-04",
+        "absolute_magnitude_h": 27.32,
+        "min_estimated_diameter_km": 0.0091317703,
+        "max_estimated_diameter_km": 0.020419259,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54154694",
+        "name": "(2021 LA1)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-04",
+        "absolute_magnitude_h": 25.22,
+        "min_estimated_diameter_km": 0.024019003,
+        "max_estimated_diameter_km": 0.0537081235,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54193830",
+        "name": "(2021 RF4)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-04",
+        "absolute_magnitude_h": 23.55,
+        "min_estimated_diameter_km": 0.0518268695,
+        "max_estimated_diameter_km": 0.1158884032,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54202332",
+        "name": "(2021 TD1)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-04",
+        "absolute_magnitude_h": 26.01,
+        "min_estimated_diameter_km": 0.0166937912,
+        "max_estimated_diameter_km": 0.0373284519,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54203006",
+        "name": "(2021 SZ4)",
+        "is_potentially_hazardous_asteroid": true,
+        "close_approach_date": "2025-10-04",
+        "absolute_magnitude_h": 20.47,
+        "min_estimated_diameter_km": 0.2140695897,
+        "max_estimated_diameter_km": 0.4786741544,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54265894",
+        "name": "(2022 FF3)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-04",
+        "absolute_magnitude_h": 27.77,
+        "min_estimated_diameter_km": 0.0074225815,
+        "max_estimated_diameter_km": 0.0165973969,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54352299",
+        "name": "(2023 FL4)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-04",
+        "absolute_magnitude_h": 25.07,
+        "min_estimated_diameter_km": 0.0257368254,
+        "max_estimated_diameter_km": 0.0575492912,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54390823",
+        "name": "(2023 TT)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-04",
+        "absolute_magnitude_h": 24.07,
+        "min_estimated_diameter_km": 0.0407901194,
+        "max_estimated_diameter_km": 0.0912094798,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54392067",
+        "name": "(2023 TM3)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-04",
+        "absolute_magnitude_h": 26.94,
+        "min_estimated_diameter_km": 0.0108781483,
+        "max_estimated_diameter_km": 0.0243242791,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54546621",
+        "name": "(2025 SS3)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-04",
+        "absolute_magnitude_h": 23.78,
+        "min_estimated_diameter_km": 0.0466181437,
+        "max_estimated_diameter_km": 0.1042413384,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54549112",
+        "name": "(2025 SG22)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-04",
+        "absolute_magnitude_h": 23.85,
+        "min_estimated_diameter_km": 0.0451393163,
+        "max_estimated_diameter_km": 0.1009345797,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54549680",
+        "name": "(2025 SZ27)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-04",
+        "absolute_magnitude_h": 25.15,
+        "min_estimated_diameter_km": 0.0248058993,
+        "max_estimated_diameter_km": 0.0554676771,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54552662",
+        "name": "(2025 TM5)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-04",
+        "absolute_magnitude_h": 25.19,
+        "min_estimated_diameter_km": 0.0243531406,
+        "max_estimated_diameter_km": 0.0544552779,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54553167",
+        "name": "(2025 TQ11)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-04",
+        "absolute_magnitude_h": 24.59,
+        "min_estimated_diameter_km": 0.0321036917,
+        "max_estimated_diameter_km": 0.0717860371,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54553670",
+        "name": "(2025 US1)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-04",
+        "absolute_magnitude_h": 25.21,
+        "min_estimated_diameter_km": 0.0241298697,
+        "max_estimated_diameter_km": 0.0539560289,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54554171",
+        "name": "(2025 TN14)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-04",
+        "absolute_magnitude_h": 26.29,
+        "min_estimated_diameter_km": 0.0146742183,
+        "max_estimated_diameter_km": 0.0328125497,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "3346460",
+        "name": "(2006 SS134)",
+        "is_potentially_hazardous_asteroid": true,
+        "close_approach_date": "2025-10-01",
+        "absolute_magnitude_h": 21.5,
+        "min_estimated_diameter_km": 0.1332155667,
+        "max_estimated_diameter_km": 0.2978790628,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "3471356",
+        "name": "(2009 TJ4)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-01",
+        "absolute_magnitude_h": 26.1,
+        "min_estimated_diameter_km": 0.0160160338,
+        "max_estimated_diameter_km": 0.0358129403,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "3730802",
+        "name": "(2015 TT238)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-01",
+        "absolute_magnitude_h": 24.62,
+        "min_estimated_diameter_km": 0.0316632126,
+        "max_estimated_diameter_km": 0.0708010957,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "3856710",
+        "name": "(2019 SG4)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-01",
+        "absolute_magnitude_h": 24.84,
+        "min_estimated_diameter_km": 0.0286124454,
+        "max_estimated_diameter_km": 0.0639793729,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "3994621",
+        "name": "(2020 DT2)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-01",
+        "absolute_magnitude_h": 27.6,
+        "min_estimated_diameter_km": 0.0080270317,
+        "max_estimated_diameter_km": 0.0179489885,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54054367",
+        "name": "(2020 SA)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-01",
+        "absolute_magnitude_h": 24.36,
+        "min_estimated_diameter_km": 0.0356906927,
+        "max_estimated_diameter_km": 0.079806815,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54157355",
+        "name": "(2021 LV2)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-01",
+        "absolute_magnitude_h": 25.27,
+        "min_estimated_diameter_km": 0.0234722638,
+        "max_estimated_diameter_km": 0.0524855773,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54235406",
+        "name": "(2022 AG)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-01",
+        "absolute_magnitude_h": 25.12,
+        "min_estimated_diameter_km": 0.0251509837,
+        "max_estimated_diameter_km": 0.0562393094,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54253542",
+        "name": "(2022 EG4)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-01",
+        "absolute_magnitude_h": 24.48,
+        "min_estimated_diameter_km": 0.0337718597,
+        "max_estimated_diameter_km": 0.0755161741,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54391010",
+        "name": "(2023 TF1)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-01",
+        "absolute_magnitude_h": 25.13,
+        "min_estimated_diameter_km": 0.0250354255,
+        "max_estimated_diameter_km": 0.0559809132,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54395903",
+        "name": "(2023 UJ1)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-01",
+        "absolute_magnitude_h": 26.11,
+        "min_estimated_diameter_km": 0.0159424468,
+        "max_estimated_diameter_km": 0.0356483948,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54415896",
+        "name": "(2023 XU10)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-01",
+        "absolute_magnitude_h": 27.66,
+        "min_estimated_diameter_km": 0.0078082728,
+        "max_estimated_diameter_km": 0.0174598287,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54543546",
+        "name": "(2025 QL23)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-01",
+        "absolute_magnitude_h": 23.44,
+        "min_estimated_diameter_km": 0.0545198907,
+        "max_estimated_diameter_km": 0.1219101818,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54546120",
+        "name": "(2025 SZ)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-01",
+        "absolute_magnitude_h": 28.18,
+        "min_estimated_diameter_km": 0.0061454682,
+        "max_estimated_diameter_km": 0.0137416847,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54549109",
+        "name": "(2025 SY21)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-01",
+        "absolute_magnitude_h": 26.93,
+        "min_estimated_diameter_km": 0.0109283596,
+        "max_estimated_diameter_km": 0.0244365549,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54549128",
+        "name": "(2025 SJ27)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-01",
+        "absolute_magnitude_h": 24.65,
+        "min_estimated_diameter_km": 0.031228777,
+        "max_estimated_diameter_km": 0.0698296682,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54548206",
+        "name": "(2025 SQ12)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-01",
+        "absolute_magnitude_h": 25.27,
+        "min_estimated_diameter_km": 0.0234722638,
+        "max_estimated_diameter_km": 0.0524855773,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54550509",
+        "name": "(2025 TP)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-01",
+        "absolute_magnitude_h": 29.28,
+        "min_estimated_diameter_km": 0.0037030108,
+        "max_estimated_diameter_km": 0.0082801838,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54550511",
+        "name": "(2025 TQ)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-01",
+        "absolute_magnitude_h": 28.93,
+        "min_estimated_diameter_km": 0.0043506583,
+        "max_estimated_diameter_km": 0.0097283677,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54550518",
+        "name": "(2025 TW)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-01",
+        "absolute_magnitude_h": 24.66,
+        "min_estimated_diameter_km": 0.0310852938,
+        "max_estimated_diameter_km": 0.0695088301,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54549684",
+        "name": "(2025 TB)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-01",
+        "absolute_magnitude_h": 26.54,
+        "min_estimated_diameter_km": 0.0130784109,
+        "max_estimated_diameter_km": 0.0292442157,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54549695",
+        "name": "(2025 TF)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-01",
+        "absolute_magnitude_h": 31.7,
+        "min_estimated_diameter_km": 0.0012149404,
+        "max_estimated_diameter_km": 0.0027166893,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "3559911",
+        "name": "(2011 ET74)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-07",
+        "absolute_magnitude_h": 26.2,
+        "min_estimated_diameter_km": 0.0152951935,
+        "max_estimated_diameter_km": 0.0342010925,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "3611402",
+        "name": "(2012 TR231)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-07",
+        "absolute_magnitude_h": 23.9,
+        "min_estimated_diameter_km": 0.04411182,
+        "max_estimated_diameter_km": 0.0986370281,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "3781897",
+        "name": "(2017 SL16)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-07",
+        "absolute_magnitude_h": 25.92,
+        "min_estimated_diameter_km": 0.0174002295,
+        "max_estimated_diameter_km": 0.038908096,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "3819574",
+        "name": "(2018 HG2)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-07",
+        "absolute_magnitude_h": 24.26,
+        "min_estimated_diameter_km": 0.0373727432,
+        "max_estimated_diameter_km": 0.0835679943,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "3831210",
+        "name": "(2018 TX1)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-07",
+        "absolute_magnitude_h": 24.34,
+        "min_estimated_diameter_km": 0.0360209346,
+        "max_estimated_diameter_km": 0.0805452583,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54016489",
+        "name": "(2020 GA2)",
+        "is_potentially_hazardous_asteroid": true,
+        "close_approach_date": "2025-10-07",
+        "absolute_magnitude_h": 21.14,
+        "min_estimated_diameter_km": 0.1572370824,
+        "max_estimated_diameter_km": 0.3515928047,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54165800",
+        "name": "(2021 NM)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-07",
+        "absolute_magnitude_h": 26.23,
+        "min_estimated_diameter_km": 0.0150853356,
+        "max_estimated_diameter_km": 0.0337318359,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54202333",
+        "name": "(2021 TE1)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-07",
+        "absolute_magnitude_h": 24.44,
+        "min_estimated_diameter_km": 0.0343997255,
+        "max_estimated_diameter_km": 0.0769201245,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54205444",
+        "name": "(2021 TD7)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-07",
+        "absolute_magnitude_h": 26.66,
+        "min_estimated_diameter_km": 0.0123752784,
+        "max_estimated_diameter_km": 0.0276719637,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54312823",
+        "name": "(2022 TD)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-07",
+        "absolute_magnitude_h": 27.73,
+        "min_estimated_diameter_km": 0.0075605776,
+        "max_estimated_diameter_km": 0.0169059655,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54490869",
+        "name": "(2024 TP14)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-07",
+        "absolute_magnitude_h": 21.25,
+        "min_estimated_diameter_km": 0.1494703242,
+        "max_estimated_diameter_km": 0.3342258056,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54545158",
+        "name": "(2025 RG3)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-07",
+        "absolute_magnitude_h": 24.15,
+        "min_estimated_diameter_km": 0.039314701,
+        "max_estimated_diameter_km": 0.0879103439,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54546916",
+        "name": "(2025 RX10)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-07",
+        "absolute_magnitude_h": 25.2,
+        "min_estimated_diameter_km": 0.0242412481,
+        "max_estimated_diameter_km": 0.0542050786,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54546614",
+        "name": "(2025 SE3)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-07",
+        "absolute_magnitude_h": 23.32,
+        "min_estimated_diameter_km": 0.0576175751,
+        "max_estimated_diameter_km": 0.1288368146,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54548503",
+        "name": "(2025 SM15)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-07",
+        "absolute_magnitude_h": 27.31,
+        "min_estimated_diameter_km": 0.0091739206,
+        "max_estimated_diameter_km": 0.0205135101,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54550522",
+        "name": "(2025 TA1)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-07",
+        "absolute_magnitude_h": 24.72,
+        "min_estimated_diameter_km": 0.0302381333,
+        "max_estimated_diameter_km": 0.0676145215,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54550578",
+        "name": "(2025 TS1)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-07",
+        "absolute_magnitude_h": 24.44,
+        "min_estimated_diameter_km": 0.0343997255,
+        "max_estimated_diameter_km": 0.0769201245,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54550580",
+        "name": "(2025 TT1)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-07",
+        "absolute_magnitude_h": 24.33,
+        "min_estimated_diameter_km": 0.0361871997,
+        "max_estimated_diameter_km": 0.0809170384,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54552671",
+        "name": "(2025 TU5)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-07",
+        "absolute_magnitude_h": 26.44,
+        "min_estimated_diameter_km": 0.0136947774,
+        "max_estimated_diameter_km": 0.0306224531,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54553040",
+        "name": "(2025 TO8)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-07",
+        "absolute_magnitude_h": 23.07,
+        "min_estimated_diameter_km": 0.0646479826,
+        "max_estimated_diameter_km": 0.1445572836,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54553389",
+        "name": "(2025 UG)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-07",
+        "absolute_magnitude_h": 27.64,
+        "min_estimated_diameter_km": 0.0078805218,
+        "max_estimated_diameter_km": 0.0176213825,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54553940",
+        "name": "(2025 UC3)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-07",
+        "absolute_magnitude_h": 24.76,
+        "min_estimated_diameter_km": 0.0296862251,
+        "max_estimated_diameter_km": 0.0663804174,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54554760",
+        "name": "(2025 UN7)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-07",
+        "absolute_magnitude_h": 26.16,
+        "min_estimated_diameter_km": 0.0155795524,
+        "max_estimated_diameter_km": 0.0348369383,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "2477719",
+        "name": "477719 (2010 SG15)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-06",
+        "absolute_magnitude_h": 25.26,
+        "min_estimated_diameter_km": 0.0235806068,
+        "max_estimated_diameter_km": 0.0527278398,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "3255174",
+        "name": "(2004 SW26)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-06",
+        "absolute_magnitude_h": 25.66,
+        "min_estimated_diameter_km": 0.0196134944,
+        "max_estimated_diameter_km": 0.0438571068,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "3648864",
+        "name": "(2013 TT5)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-06",
+        "absolute_magnitude_h": 26.3,
+        "min_estimated_diameter_km": 0.0146067964,
+        "max_estimated_diameter_km": 0.0326617897,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "3781891",
+        "name": "(2017 ST16)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-06",
+        "absolute_magnitude_h": 24.2,
+        "min_estimated_diameter_km": 0.0384197891,
+        "max_estimated_diameter_km": 0.0859092601,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "3785751",
+        "name": "(2017 TS3)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-06",
+        "absolute_magnitude_h": 22.17,
+        "min_estimated_diameter_km": 0.0978486812,
+        "max_estimated_diameter_km": 0.2187963027,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "3838904",
+        "name": "(2019 ED1)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-06",
+        "absolute_magnitude_h": 27.63,
+        "min_estimated_diameter_km": 0.0079168967,
+        "max_estimated_diameter_km": 0.0177027191,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54131736",
+        "name": "(2021 ED5)",
+        "is_potentially_hazardous_asteroid": true,
+        "close_approach_date": "2025-10-06",
+        "absolute_magnitude_h": 20.03,
+        "min_estimated_diameter_km": 0.2621530873,
+        "max_estimated_diameter_km": 0.5861921237,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54211501",
+        "name": "(2021 UO)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-06",
+        "absolute_magnitude_h": 20.49,
+        "min_estimated_diameter_km": 0.2121069879,
+        "max_estimated_diameter_km": 0.4742856434,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54215637",
+        "name": "(2021 UV9)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-06",
+        "absolute_magnitude_h": 23.91,
+        "min_estimated_diameter_km": 0.0439091446,
+        "max_estimated_diameter_km": 0.0981838322,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54240297",
+        "name": "(2022 BB3)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-06",
+        "absolute_magnitude_h": 22.93,
+        "min_estimated_diameter_km": 0.0689532874,
+        "max_estimated_diameter_km": 0.154184238,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54318589",
+        "name": "(2022 UN5)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-06",
+        "absolute_magnitude_h": 25.13,
+        "min_estimated_diameter_km": 0.0250354255,
+        "max_estimated_diameter_km": 0.0559809132,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54416724",
+        "name": "(2023 XX12)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-06",
+        "absolute_magnitude_h": 24.76,
+        "min_estimated_diameter_km": 0.0296862251,
+        "max_estimated_diameter_km": 0.0663804174,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54486545",
+        "name": "(2024 TK)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-06",
+        "absolute_magnitude_h": 23.09,
+        "min_estimated_diameter_km": 0.0640552863,
+        "max_estimated_diameter_km": 0.1432319745,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54488497",
+        "name": "(2024 TL5)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-06",
+        "absolute_magnitude_h": 27.59,
+        "min_estimated_diameter_km": 0.0080640828,
+        "max_estimated_diameter_km": 0.0180318372,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54496027",
+        "name": "(2024 UJ5)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-06",
+        "absolute_magnitude_h": 25.64,
+        "min_estimated_diameter_km": 0.0197949759,
+        "max_estimated_diameter_km": 0.0442629117,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54547366",
+        "name": "(2025 SU6)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-06",
+        "absolute_magnitude_h": 24.36,
+        "min_estimated_diameter_km": 0.0356906927,
+        "max_estimated_diameter_km": 0.079806815,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54549119",
+        "name": "(2025 SC24)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-06",
+        "absolute_magnitude_h": 25.29,
+        "min_estimated_diameter_km": 0.0232570687,
+        "max_estimated_diameter_km": 0.0520043867,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54549120",
+        "name": "(2025 SH25)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-06",
+        "absolute_magnitude_h": 26.81,
+        "min_estimated_diameter_km": 0.0115492818,
+        "max_estimated_diameter_km": 0.0258249791,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54550524",
+        "name": "(2025 TC1)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-06",
+        "absolute_magnitude_h": 26.83,
+        "min_estimated_diameter_km": 0.0114433973,
+        "max_estimated_diameter_km": 0.0255882143,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54549688",
+        "name": "(2025 SL29)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-06",
+        "absolute_magnitude_h": 23.92,
+        "min_estimated_diameter_km": 0.0437074004,
+        "max_estimated_diameter_km": 0.0977327184,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54553917",
+        "name": "(2025 UF2)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-06",
+        "absolute_magnitude_h": 24.48,
+        "min_estimated_diameter_km": 0.0337718597,
+        "max_estimated_diameter_km": 0.0755161741,
+        "orbiting_body": "Earth"
+    },
+    {
+        "_id": "54556655",
+        "name": "(2025 UK31)",
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_date": "2025-10-06",
+        "absolute_magnitude_h": 24.562,
+        "min_estimated_diameter_km": 0.0325203324,
+        "max_estimated_diameter_km": 0.072717674,
+        "orbiting_body": "Earth"
+    }
+]

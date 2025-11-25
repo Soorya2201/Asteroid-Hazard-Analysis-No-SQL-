@@ -3,23 +3,16 @@ import pprint
 import pickle
 
 class CustomJSONParser:
-    """
-    A simple, recursive-descent parser for a subset of JSON.
-    (Self-contained, identical to the previous version, but with critical bug fixes)
-    """
     
     def __init__(self, json_string):
-        """Initializes the parser with the raw JSON string, stripped of leading/trailing whitespace."""
         self.text = json_string.strip()
         self.index = 0
         
     def _consume_whitespace(self):
-        """Moves the internal index past any whitespace."""
         while self.index < len(self.text) and self.text[self.index].isspace():
             self.index += 1
 
     def _consume_token(self, expected_token):
-        """Consumes an expected token and advances the index."""
         self._consume_whitespace()
         if self.text.startswith(expected_token, self.index):
             self.index += len(expected_token)
@@ -28,26 +21,22 @@ class CustomJSONParser:
         raise ValueError(f"Expected '{expected_token}' but found '{self.text[self.index:self.index+10]}...' at index {self.index}")
 
     def _peek_next_char(self):
-        """Returns the next non-whitespace character without moving the index."""
         i = self.index
         while i < len(self.text) and self.text[i].isspace():
             i += 1
         return self.text[i] if i < len(self.text) else None
 
     def _parse_string(self):
-        """Parses a JSON string (must start and end with double quotes)."""
         if self.text[self.index] != '"':
             raise ValueError(f"Expected start of string (double quote) at index {self.index}")
-        
-        self.index += 1 # Consume the opening quote
+        self.index += 1 
         start = self.index
-        
+
         while self.index < len(self.text):
             char = self.text[self.index]
-            # Simple check for closing quote (ignoring complex escaping)
             if char == '"' and self.text[self.index - 1] != '\\':
                 result = self.text[start:self.index]
-                self.index += 1 # Consume the closing quote
+                self.index += 1 
                 self._consume_whitespace()
                 return result
             self.index += 1
@@ -55,17 +44,13 @@ class CustomJSONParser:
         raise ValueError("Unterminated string reached end of input.")
 
     def _parse_number(self):
-        """Parses a JSON number (integer or float)."""
         start = self.index
-        # Using regex to capture the full number token
         match = re.match(r'^-?(?:0|[1-9]\d*)(?:\.\d+)?(?:[eE][+-]?\d+)?', self.text[self.index:])
         
         if match:
             number_str = match.group(0)
             self.index += len(number_str)
             self._consume_whitespace()
-            
-            # Convert to Python type (float if decimal/exponent, otherwise integer)
             if '.' in number_str or 'e' in number_str or 'E' in number_str:
                 return float(number_str)
             else:
@@ -74,7 +59,6 @@ class CustomJSONParser:
         raise ValueError(f"Could not parse valid number starting at index {start}")
 
     def _parse_value(self):
-        """Determines the type of the next value and calls the appropriate parser function."""
         self._consume_whitespace()
         current_char = self.text[self.index]
 
@@ -102,14 +86,9 @@ class CustomJSONParser:
         raise ValueError(f"Unknown value type starting with '{self.text[self.index:self.index+10]}...' at index {self.index}")
 
     def _parse_array(self):
-        """
-        Parses a JSON array (list) and handles nested values (RECURSIVE).
-        FIXED: Logic now checks for ']' before expecting a comma.
-        """
         result = []
-        self._consume_token('[') # Consume '['
+        self._consume_token('[')
         
-        # Check for empty array
         if self._peek_next_char() == ']':
             self.index += 1
             self._consume_whitespace()
@@ -119,56 +98,40 @@ class CustomJSONParser:
             value = self._parse_value() 
             result.append(value)
             
-            # Check for termination (']')
             if self._peek_next_char() == ']':
                 self.index += 1
                 self._consume_whitespace()
                 break
             
-            # If not terminated, must be followed by a comma
             self._consume_token(',')
 
         return result
 
     def _parse_object(self):
-        """
-        Parses a JSON object (dictionary) and handles nested values (RECURSIVE).
-        FIXED: Logic now checks for '}' before expecting a comma.
-        """
         result = {}
-        self._consume_token('{') # Consume '{'
+        self._consume_token('{')
         
-        # Check for empty object
         if self._peek_next_char() == '}':
             self.index += 1
             self._consume_whitespace()
             return result
             
         while True:
-            # 1. Parse Key (must be a string)
             key = self._parse_string()
-            
-            # 2. Consume ':'
             self._consume_token(':')
-            
-            # 3. Parse Value (recursive call handles nesting)
             value = self._parse_value()
-            
             result[key] = value
             
-            # Check for termination ('}')
             if self._peek_next_char() == '}':
                 self.index += 1
                 self._consume_whitespace()
                 break
             
-            # If not terminated, must be followed by a comma
             self._consume_token(',')
         
         return result
 
     def parse_root(self):
-        """The entry point for parsing the entire JSON structure."""
         self._consume_whitespace()
         
         if self.text[self.index] == '{':
@@ -178,40 +141,33 @@ class CustomJSONParser:
         else:
             raise ValueError("Root element must be an object or an array.")
             
-        # Optional: Check if we successfully parsed to the end of the text
         self._consume_whitespace()
         if self.index < len(self.text):
             raise ValueError(f"Garbage data found after root element at index {self.index}")
             
         return data
 
+
 def custom_json_load(file_path):
-    """
-    Mirrors json.load(file_path) by reading the file and using the custom parser.
-    """
+    """Load and parse JSON from file path"""
     try:
         with open(file_path, 'r') as f:
             json_text = f.read()
             
         parser = CustomJSONParser(json_text)
         data = parser.parse_root()
-        
         return data
         
     except FileNotFoundError:
         print(f"Error: File not found at {file_path}")
         return None
     except ValueError as e:
-        # Print the error for debugging purposes
         print(f"Error parsing JSON: {e}") 
         return None
 
+
 def extract_neo_data(json_data):
-    """
-    Extracts asteroid data - handles both list and dict formats.
-    If it's a list, assumes it's already a list of asteroid dictionaries.
-    If it's a dict, extracts from 'near_earth_objects' structure.
-    """
+    """Extract primary asteroid data from various JSON formats"""
     all_asteroids = []
     
     # Handle case where JSON root is a list
@@ -221,7 +177,7 @@ def extract_neo_data(json_data):
             if isinstance(neo, dict):
                 # Extract relevant fields, handling different possible structures
                 flattened_neo = {
-                    '_id': neo.get('neo_reference_id') or neo.get('_id') or neo.get('id'),
+                    '_id': neo.get('neo_reference_id') or neo.get('_id') or neo.get('id') or neo.get('asteroid_id'),
                     'name': neo.get('name'),
                     'is_potentially_hazardous_asteroid': neo.get('is_potentially_hazardous_asteroid') or neo.get('hazardous'),
                     'close_approach_date': neo.get('close_approach_date') or neo.get('date'),
@@ -232,7 +188,6 @@ def extract_neo_data(json_data):
                 }
                 all_asteroids.append(flattened_neo)
     
-    # Handle case where JSON root is a dict with 'near_earth_objects'
     elif isinstance(json_data, dict):
         print("Detected dict format - extracting from 'near_earth_objects' structure...")
         near_earth_objects = json_data.get('near_earth_objects', {})
@@ -253,49 +208,100 @@ def extract_neo_data(json_data):
     
     return all_asteroids
 
+
+def extract_secondary_data(json_data):
+    """
+    Extract secondary data (like asteroids_synthetic.json) for JOIN operations.
+    This function handles flat JSON structures with asteroid metadata.
+    """
+    secondary_records = []
+    
+    if isinstance(json_data, list):
+        print(f"Processing {len(json_data)} secondary records...")
+        for record in json_data:
+            if isinstance(record, dict):
+                # Keep all fields as-is, just ensure consistency
+                cleaned_record = {
+                    'asteroid_id': record.get('asteroid_id') or record.get('_id') or record.get('id'),
+                    'name': record.get('name'),
+                    'close_approach_date': record.get('close_approach_date') or record.get('date'),
+                    'absolute_magnitude_h': record.get('absolute_magnitude_h') or record.get('magnitude'),
+                    'min_estimated_diameter_km': record.get('min_estimated_diameter_km') or record.get('min_diameter'),
+                    'max_estimated_diameter_km': record.get('max_estimated_diameter_km') or record.get('max_diameter'),
+                    'is_potentially_hazardous_asteroid': record.get('is_potentially_hazardous_asteroid') or record.get('hazardous'),
+                    'orbiting_body': record.get('orbiting_body')
+                }
+                
+                # Add any extra fields that might be unique to secondary dataset
+                for key, value in record.items():
+                    if key not in cleaned_record:
+                        cleaned_record[key] = value
+                
+                secondary_records.append(cleaned_record)
+    
+    elif isinstance(json_data, dict):
+        print("Secondary data is a dict - extracting records...")
+        # Handle case where secondary data might be nested
+        if 'data' in json_data:
+            return extract_secondary_data(json_data['data'])
+        elif 'records' in json_data:
+            return extract_secondary_data(json_data['records'])
+        else:
+            # Treat the dict itself as a single record
+            secondary_records.append(json_data)
+    
+    print(f"✓ Extracted {len(secondary_records)} secondary records")
+    return secondary_records
+
+
 if __name__ == '__main__':
-    FILE_PATH = "asteroids.json"
-    OUTPUT_PATH = "asteroids.pkl"
+    # Test with primary data
+    PRIMARY_FILE = "asteroids.json"
+    PRIMARY_OUTPUT = "asteroids.pkl"
+    
+    # Test with secondary data
+    SECONDARY_FILE = "asteroids_synthetic.json"
+    SECONDARY_OUTPUT = "asteroids_secondary.pkl"
+    
+    print("="*60)
+    print("TESTING PRIMARY DATA EXTRACTION")
+    print("="*60)
     
     try:
-        print(f"Reading JSON from {FILE_PATH}...")
-        parsed_data = custom_json_load(FILE_PATH)
+        print(f"Reading JSON from {PRIMARY_FILE}...")
+        parsed_data = custom_json_load(PRIMARY_FILE)
         
         if parsed_data:
-            print("JSON parsed successfully!")
-            print(f"Root type: {type(parsed_data).__name__}")
-            
-            if isinstance(parsed_data, list):
-                print(f"Root is a list with {len(parsed_data)} items")
-            elif isinstance(parsed_data, dict):
-                print(f"Root is a dict with keys: {list(parsed_data.keys())}")
-            
-            print(f"\nExtracting asteroid data...")
             clean_data = extract_neo_data(parsed_data)
+            print(f"Extracted {len(clean_data)} primary asteroid records.")
             
-            print(f"Extracted {len(clean_data)} asteroid records.")
-            print(f"\nSaving data to {OUTPUT_PATH}...")
-            
-            # Save the list of dictionaries to pickle file
-            with open(OUTPUT_PATH, 'wb') as f: 
+            with open(PRIMARY_OUTPUT, 'wb') as f: 
                 pickle.dump(clean_data, f)
-            
-            print(f"✓ Data saved successfully to {OUTPUT_PATH}")
-            
-            # Verify the data was saved correctly
-            print("\n--- Verification ---")
-            with open(OUTPUT_PATH, 'rb') as f:
-                loaded_data = pickle.load(f)
-            
-            print(f"Loaded {len(loaded_data)} records from pickle file")
-            print(f"\nFirst asteroid record:")
-            pprint.pprint(loaded_data[0])
-            
-            if len(loaded_data) > 1:
-                print(f"\nSecond asteroid record:")
-                pprint.pprint(loaded_data[1])
+            print(f"✓ Primary data saved to {PRIMARY_OUTPUT}")
             
     except Exception as e:
-        print(f"An unexpected error occurred: {e}")
-        import traceback
-        traceback.print_exc()
+        print(f"Error with primary data: {e}")
+    
+    print("\n" + "="*60)
+    print("TESTING SECONDARY DATA EXTRACTION")
+    print("="*60)
+    
+    try:
+        print(f"Reading JSON from {SECONDARY_FILE}...")
+        parsed_data = custom_json_load(SECONDARY_FILE)
+        
+        if parsed_data:
+            clean_data = extract_secondary_data(parsed_data)
+            print(f"Extracted {len(clean_data)} secondary records.")
+            
+            # Show sample
+            if clean_data:
+                print("\nSample secondary record:")
+                pprint.pprint(clean_data[0])
+            
+            with open(SECONDARY_OUTPUT, 'wb') as f: 
+                pickle.dump(clean_data, f)
+            print(f"✓ Secondary data saved to {SECONDARY_OUTPUT}")
+            
+    except Exception as e:
+        print(f"Error with secondary data: {e}")

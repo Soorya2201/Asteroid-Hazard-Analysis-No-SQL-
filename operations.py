@@ -2,32 +2,17 @@ import pprint
 import pickle
 
 class NeoOperations:
-    """
-    A query engine to perform database-like operations on a list of dictionaries.
-    (Filtering, Projection, Group By, Aggregation, Join, Sort, Distinct)
-    """
-    
     def __init__(self, data):
-        """
-        Initialize with a list of dictionaries.
-        """
         if not isinstance(data, list):
             raise ValueError("Data must be a list of dictionaries.")
         self.data = data
 
     # --- 1. Filter ---
     def filter_data(self, condition_func):
-        """
-        Filters the dataset based on a lambda function.
-        Example: filter_data(lambda x: x['is_potentially_hazardous_asteroid'] is True)
-        """
         return [row for row in self.data if condition_func(row)]
 
     # --- 2. Projection ---
     def project_data(self, fields):
-        """
-        Selects specific keys (columns) from the dataset.
-        """
         projected = []
         for row in self.data:
             new_row = {k: row.get(k) for k in fields if k in row}
@@ -36,10 +21,6 @@ class NeoOperations:
 
     # --- 3. Group By ---
     def group_by(self, key):
-        """
-        Groups data by a specific key. 
-        Returns: {group_value: [list_of_rows]}
-        """
         grouped_results = {}
         for row in self.data:
             group_value = row.get(key, 'Unknown')
@@ -50,10 +31,7 @@ class NeoOperations:
 
     # --- 4. Aggregation ---
     def aggregate(self, grouped_data, field, operation='count'):
-        """
-        Performs calculations on grouped data.
-        Operations: 'count', 'sum', 'avg', 'min', 'max'
-        """
+       
         results = {}
         for group, rows in grouped_data.items():
             # Extract values, ignoring None
@@ -77,9 +55,6 @@ class NeoOperations:
 
     # --- 5. Join ---
     def join_data(self, other_dataset, local_key, foreign_key):
-        """
-        Performs an Inner Join with another list of dictionaries.
-        """
         results = []
         # Convert other dataset to a map for O(1) lookup
         foreign_map = {item.get(foreign_key): item for item in other_dataset}
@@ -91,9 +66,8 @@ class NeoOperations:
                 results.append(merged)
         return results
 
-    # --- EXTRA 1: Sorting ---
+
     def sort_data(self, key, descending=False):
-        # Helper to handle sorting when values might be None
         def sort_key(row):
             val = row.get(key)
             # Tuple ensures None values are handled safely (usually placed first/last)
@@ -101,11 +75,7 @@ class NeoOperations:
         
         return sorted(self.data, key=sort_key, reverse=descending)
 
-    # --- EXTRA 2: Distinct ---
     def get_distinct(self, key):
-        """
-        Returns a list of unique values for a specific key.
-        """
         seen = set()
         unique_list = []
         for row in self.data:
@@ -115,10 +85,6 @@ class NeoOperations:
                 unique_list.append(val)
         return unique_list
 
-
-# ==========================================
-# HELPER FUNCTION TO LOAD PICKLE DATA
-# ==========================================
 def load_pickle_data(filepath):
     """
     Loads data from a pickle file.
@@ -136,11 +102,9 @@ def load_pickle_data(filepath):
         return None
 
 
-# ==========================================
-# TEST EXECUTION
-# ==========================================
+
 if __name__ == "__main__":
-    # Load the pickle file first
+
     pickle_file = "asteroids.pkl"
     print(f"--- Loading Data from {pickle_file} ---")
     sample_data = load_pickle_data(pickle_file)
@@ -186,12 +150,11 @@ if __name__ == "__main__":
     grouped = ops.group_by('orbiting_body')
     print(f"Groups found: {list(grouped.keys())}")
     
-    # Count per group
+
     counts = ops.aggregate(grouped, 'absolute_magnitude_h', 'count')
     print("\nCount by orbiting body:")
     pprint.pprint(counts)
     
-    # Average magnitude per group
     avg_mag = ops.aggregate(grouped, 'absolute_magnitude_h', 'avg')
     print("\nAverage magnitude by orbiting body:")
     pprint.pprint(avg_mag)
@@ -205,8 +168,7 @@ if __name__ == "__main__":
     print("\n" + "="*60)
     print("--- 6. Join (Mission Status) ---")
     print("="*60)
-    # Mock dataset to join with (use actual IDs from your data)
-    # Get some actual IDs from the loaded data
+  
     sample_ids = [asteroid.get('_id') for asteroid in sample_data[:3] if asteroid.get('_id')]
     
     missions = [
